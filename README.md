@@ -223,10 +223,3 @@ graphviz     >= 0.20.0   (optional — for rendering .dot file)
 
 ---
 
-## 📄 License
-
-[MIT License](LICENSE) — Feel free to use, modify, and distribute.
-
----
-
-*Project built as part of the Elevate Labs ML curriculum — Task 5.*
